@@ -1,2 +1,2 @@
 Welcome to the diepcustom5 wiki!
-https://login.nvgs.nvidia.com/v1/nfactor/email-auth?code=1f8EkvA7_uTMKrbRi7cFpbjr_Cf426aT97xi6EBTzyFsrknxoeGc6V908WLZissJ.MTEzODEyMzc1NDc3NjExMzE1Mg==&theme=Noir&locale=en-US
+https://login.nvgs.nvidia.com/v1/nfactor/email-auth?code=J0QBA_8m1Mv9Ny1R8ILPznPzAfdh8dcRXC-0hzOHt-G9hmqv8OupJD173i1EJtzz.MTEzODQ3MjMxMDI1OTk0NTQ3Mg==&theme=Noir&locale=en-US
